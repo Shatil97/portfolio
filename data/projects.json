@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "title": "E-Commerce Dashboard",
+        "shortDescription": "A complete analytics dashboard for online stores featuring real-time data visualization and inventory management.",
+        "techStacks": ["React", "Node.js", "MongoDB"],
+        "coverImage": "",
+        "githubLink": "https://github.com/yourusername/ecommerce-dashboard",
+        "liveDemoLink": "https://ecommerce-dashboard-demo.com"
+    },
+    {
+        "id": 2,
+        "title": "TaskMaster App",
+        "shortDescription": "Productivity application helping teams collaborate efficiently with Kanban boards and live chat.",
+        "techStacks": ["Vue", "Firebase", "Tailwind"],
+        "githubLink": "https://github.com/yourusername/taskmaster",
+        "coverImage": "",
+        "liveDemoLink": ""
+    },
+    {
+        "id": 3,
+        "title": "AI Image Generator",
+        "shortDescription": "An interface connecting to Stable Diffusion API allowing users to generate art from text prompts.",
+        "techStacks": ["Next.js", "OpenAI", "Vercel"],
+        "coverImage": "",
+        "githubLink": "",
+        "liveDemoLink": "https://ai-image-gen-demo.com"
+    }
+]
