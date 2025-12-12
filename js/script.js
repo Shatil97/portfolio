@@ -182,7 +182,7 @@ function renderProjects(projects) {
         }
 
         return `
-            <div class="group rounded-xl overflow-hidden bg-white/5 border border-white/10 hover:border-purple-500/50 transition-all">
+            <div class="group rounded-xl overflow-hidden bg-white/5 border border-white/10  transition-all">
                 <!-- Cover Image -->
                 <div class="h-48 bg-gradient-to-br ${gradient} relative overflow-hidden">
                     ${coverSection}
@@ -193,7 +193,7 @@ function renderProjects(projects) {
                         <h3 class="text-xl font-bold">${project.title}</h3>
                         ${actionLinks}
                     </div>
-                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">${project.shortDescription}</p>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">${project.description}</p>
                     <div class="flex flex-wrap gap-2">
                         ${techTags}
                     </div>

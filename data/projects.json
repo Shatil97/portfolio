@@ -1,29 +1,21 @@
 [
     {
         "id": 1,
-        "title": "E-Commerce Dashboard",
-        "shortDescription": "A complete analytics dashboard for online stores featuring real-time data visualization and inventory management.",
-        "techStacks": ["React", "Node.js", "MongoDB"],
-        "coverImage": "",
-        "githubLink": "https://github.com/yourusername/ecommerce-dashboard",
-        "liveDemoLink": "https://ecommerce-dashboard-demo.com"
-    },
-    {
-        "id": 2,
-        "title": "TaskMaster App",
-        "shortDescription": "Productivity application helping teams collaborate efficiently with Kanban boards and live chat.",
-        "techStacks": ["Vue", "Firebase", "Tailwind"],
-        "githubLink": "https://github.com/yourusername/taskmaster",
-        "coverImage": "",
+        "title": "CookBook",
+        "description": "Over a million people face the same kitchen problems every single day…\nAnd I used that frustration as fuel to build something better. 🍳\n\nIf you've ever struggled with:\n- Not knowing what to cook\n- Missing ingredients\n- Overwhelming recipe choices\n- Messy grocery planning\n- Hard-to-follow instructions\n- Losing your saved recipes\n…you're not alone.\n\nSo, I built CookBook — a clean, modern, all-in-one cooking companion.\nFrom AI Chef Assistant, Cook With What You Have, Categories, Saved recipes, Meal Planning, to a smart Grocery Checklist — every feature solves a real kitchen problem.",
+        "techStacks": ["Kotlin", "Jetpack Compose", "Firebase","Figma"],
+        "coverImage": "/data/covers/cookbook-cover.png",
+        "githubLink": "",
         "liveDemoLink": ""
     },
     {
-        "id": 3,
-        "title": "AI Image Generator",
-        "shortDescription": "An interface connecting to Stable Diffusion API allowing users to generate art from text prompts.",
-        "techStacks": ["Next.js", "OpenAI", "Vercel"],
-        "coverImage": "",
+        "id": 2,
+        "title": "Moments",
+        "description": "Moments is your complete digital hub, combining the speed of real-time feeds with the depth of community connection and the intimacy of secure messaging. We've taken the best features of platforms like Twitter, Facebook, and WhatsApp and integrated them into a single, beautifully designed application focused on effortless user experience (UX) and a sleek, modern interface (UI).\n\nKey features include:\n\n1. Real-Time Micro-Blogging: Share quick updates, media, and follow trending topics instantly.\n2. Community Connection: Create detailed profiles, join dedicated groups, and share comprehensive life updates with friends and family.\n3. Integrated Secure Chat: Enjoy high-speed, 1:1 and group messaging with full media support.\n4. Superior UI/UX: Navigate a fluid, intuitive, and visually appealing interface built for modern users.",
+        "techStacks": ["Kotlin", "Jetpack Compose", "Firebase","Figma"],
+        "coverImage": "/data/covers/moments-cover.png",
         "githubLink": "",
-        "liveDemoLink": "https://ai-image-gen-demo.com"
+        "liveDemoLink": ""
     }
+    
 ]
