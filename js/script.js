@@ -7,11 +7,37 @@ document.addEventListener('DOMContentLoaded', () => {
     const contactForm = document.getElementById('contactForm');
     const downloadBtn = document.getElementById('downloadBtn');
 
+    // Modal Elements
+    const modal = document.getElementById('projectModal');
+    const modalContent = document.getElementById('modalContent');
+    const closeModalBtn = document.getElementById('closeModal');
+
     // Load and Render Projects
     loadProjects();
     
     // Initialize Typing Animation
     initTypingAnimation();
+
+    // Modal Close Handler
+    if (closeModalBtn) {
+        closeModalBtn.addEventListener('click', closeModal);
+    }
+
+    // Close modal when clicking outside content
+    if (modal) {
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    }
+
+    // Close modal with ESC key
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
+            closeModal();
+        }
+    });
 
     // Navbar Blur Effect on Scroll
     window.addEventListener('scroll', () => {
@@ -182,7 +208,7 @@ function renderProjects(projects) {
         }
 
         return `
-            <div class="group rounded-xl overflow-hidden bg-white/5 border border-white/10  transition-all">
+            <div class="group rounded-xl overflow-hidden bg-white/5 border border-white/10 transition-all cursor-pointer" onclick="openProjectModal('${project.layoutFile}')">
                 <!-- Cover Image -->
                 <div class="h-48 bg-gradient-to-br ${gradient} relative overflow-hidden">
                     ${coverSection}
@@ -204,6 +230,73 @@ function renderProjects(projects) {
 
     // Re-initialize Lucide icons for newly added elements
     lucide.createIcons();
+}
+
+// Open Project Modal
+async function openProjectModal(layoutFile) {
+    const modal = document.getElementById('projectModal');
+    const modalContent = document.getElementById('modalContent');
+    
+    if (!modal || !modalContent) return;
+
+    try {
+        // Load the project layout HTML
+        const response = await fetch(layoutFile);
+        if (!response.ok) {
+            throw new Error('Layout file not found');
+        }
+        const html = await response.text();
+        
+        // Insert the HTML into modal
+        modalContent.innerHTML = html;
+        
+        // Show modal
+        modal.classList.remove('hidden');
+        
+        // Trigger animation
+        setTimeout(() => {
+            modal.classList.add('active');
+        }, 10);
+        
+        // Prevent body scroll
+        document.body.style.overflow = 'hidden';
+        
+        // Re-initialize Lucide icons
+        lucide.createIcons();
+    } catch (error) {
+        console.error('Error loading project layout:', error);
+        modalContent.innerHTML = `
+            <div class="text-center py-12">
+                <i data-lucide="alert-circle" class="w-16 h-16 mx-auto mb-4 text-red-500"></i>
+                <h3 class="text-xl font-bold mb-2">Layout not found</h3>
+                <p class="text-gray-400">The project layout file is not available yet.</p>
+            </div>
+        `;
+        
+        // Show modal anyway to display error
+        modal.classList.remove('hidden');
+        setTimeout(() => {
+            modal.classList.add('active');
+        }, 10);
+        
+        document.body.style.overflow = 'hidden';
+        lucide.createIcons();
+    }
+}
+
+// Close Modal
+function closeModal() {
+    const modal = document.getElementById('projectModal');
+    if (!modal) return;
+    
+    // Remove active class for animation
+    modal.classList.remove('active');
+    
+    // Hide modal after animation
+    setTimeout(() => {
+        modal.classList.add('hidden');
+        document.body.style.overflow = '';
+    }, 300);
 }
 
 // Typing Animation

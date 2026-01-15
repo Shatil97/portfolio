@@ -81,14 +81,12 @@
                     </h2>
                     
                     <p class="text-gray-400 max-w-lg leading-relaxed mx-auto lg:mx-0">
-                        I'm a curious tinkerer who loves turning "what if" into "check this out." 
-                        Whether it's cracking a tricky bug or dreaming up something totally new, 
-                        I'm always up for the challenge. Let's build something cool together!
+                       I’m a designer and developer who loves solving problems and helping others by turning challenges into creative solutions
                     </p>
 
                     <div class="flex flex-wrap gap-4 pt-4 justify-center lg:justify-start">
                         <a href="#contact" class="group relative px-8 py-3 rounded-lg bg-white text-black font-bold overflow-hidden">
-                            <span class="relative z-10 group-hover:text-white transition-colors">Contact Me</span>
+                            <span class="relative z-10 group-hover:text-white transition-colors">Get In Touch</span>
                             <div class="absolute inset-0 h-full w-full scale-0 rounded-lg transition-all duration-300 group-hover:scale-100 group-hover:bg-purple-600"></div>
                         </a>
                         
@@ -99,10 +97,10 @@
                     </div>
 
                     <div class="flex gap-6 pt-6 text-gray-500 justify-center lg:justify-start">
-                        <a href="#" class="hover:text-white transition-colors"><i data-lucide="github"></i></a>
-                        <a href="#" class="hover:text-pink-400 transition-colors"><i data-lucide="instagram"></i></a>
-                        <a href="#" class="hover:text-blue-400 transition-colors"><i data-lucide="linkedin"></i></a>
-                        <a href="#" class="hover:text-blue-300 transition-colors"><i data-lucide="twitter"></i></a>
+                        <a href="https://github.com/Shatil97" class="hover:text-white transition-colors"><i data-lucide="github"></i></a>
+                        <a href="https://www.instagram.com/shatilthedev/" class="hover:text-pink-400 transition-colors"><i data-lucide="instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/shatilthedev" class="hover:text-blue-400 transition-colors"><i data-lucide="linkedin"></i></a>
+                        <a href="https://x.com/ShatilTheDev" class="hover:text-blue-300 transition-colors"><i data-lucide="twitter"></i></a>
                     </div>
                 </div>
             </div>
@@ -371,7 +369,17 @@
     </section>
     <!-- ==================== END CONTACT SECTION ==================== -->
 
-    
+    <!-- Project Details Modal -->
+    <div id="projectModal" class="modal-overlay hidden">
+        <div class="modal-container">
+            <button id="closeModal" class="modal-close-btn">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div id="modalContent" class="modal-content">
+                <!-- Project layout will be loaded here -->
+            </div>
+        </div>
+    </div>
 
     <script src="js/script.js"></script>
 </body>

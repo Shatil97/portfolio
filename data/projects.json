@@ -6,7 +6,8 @@
         "techStacks": ["Kotlin", "Jetpack Compose", "Firebase","Figma"],
         "coverImage": "/data/covers/cookbook-cover.png",
         "githubLink": "",
-        "liveDemoLink": ""
+        "liveDemoLink": "",
+        "layoutFile": "data/projects/cookbook-layout.html"
     },
     {
         "id": 2,
@@ -15,7 +16,8 @@
         "techStacks": ["Kotlin", "Jetpack Compose", "Firebase","Figma"],
         "coverImage": "/data/covers/moments-cover.png",
         "githubLink": "",
-        "liveDemoLink": ""
+        "liveDemoLink": "",
+        "layoutFile": "data/projects/moments-layout.html"
     }
     
 ]
